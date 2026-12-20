@@ -1,16 +1,22 @@
 {
-  "updated_at": "2026-12-20T15:06:11+08:00",
+  "updated_at": "2026-12-21T00:49:27+08:00",
   "license": "CC-BY-4.0",
-  "total_tracked_entries": 281,
-  "football_count": 262,
+  "total_tracked_entries": 287,
+  "football_count": 268,
   "basketball_count": 6,
   "esports_count": 13,
   "leagues": [
     {
       "league_slug": "premier-league",
-      "tracked_analyses": 32,
+      "tracked_analyses": 33,
       "hub_en": "https://s.luna0.com/en/league/premier-league",
       "hub_zh": "https://s.luna0.com/league/premier-league"
+    },
+    {
+      "league_slug": "la-liga",
+      "tracked_analyses": 29,
+      "hub_en": "https://s.luna0.com/en/league/la-liga",
+      "hub_zh": "https://s.luna0.com/league/la-liga"
     },
     {
       "league_slug": "football-other",
@@ -19,16 +25,16 @@
       "hub_zh": "https://s.luna0.com/league/football-other"
     },
     {
-      "league_slug": "la-liga",
-      "tracked_analyses": 27,
-      "hub_en": "https://s.luna0.com/en/league/la-liga",
-      "hub_zh": "https://s.luna0.com/league/la-liga"
-    },
-    {
       "league_slug": "serie-a",
-      "tracked_analyses": 21,
+      "tracked_analyses": 23,
       "hub_en": "https://s.luna0.com/en/league/serie-a",
       "hub_zh": "https://s.luna0.com/league/serie-a"
+    },
+    {
+      "league_slug": "bundesliga",
+      "tracked_analyses": 18,
+      "hub_en": "https://s.luna0.com/en/league/bundesliga",
+      "hub_zh": "https://s.luna0.com/league/bundesliga"
     },
     {
       "league_slug": "eredivisie",
@@ -37,14 +43,8 @@
       "hub_zh": "https://s.luna0.com/league/eredivisie"
     },
     {
-      "league_slug": "bundesliga",
-      "tracked_analyses": 17,
-      "hub_en": "https://s.luna0.com/en/league/bundesliga",
-      "hub_zh": "https://s.luna0.com/league/bundesliga"
-    },
-    {
       "league_slug": "a-league",
-      "tracked_analyses": 15,
+      "tracked_analyses": 16,
       "hub_en": "https://s.luna0.com/en/league/a-league",
       "hub_zh": "https://s.luna0.com/league/a-league"
     },
@@ -80,7 +80,7 @@
     },
     {
       "league_slug": "bundesliga-2",
-      "tracked_analyses": 9,
+      "tracked_analyses": 10,
       "hub_en": "https://s.luna0.com/en/league/bundesliga-2",
       "hub_zh": "https://s.luna0.com/league/bundesliga-2"
     },
@@ -95,6 +95,12 @@
       "tracked_analyses": 7,
       "hub_en": "https://s.luna0.com/en/league/liga-portugal",
       "hub_zh": "https://s.luna0.com/league/liga-portugal"
+    },
+    {
+      "league_slug": "hk-premier-league",
+      "tracked_analyses": 6,
+      "hub_en": "https://s.luna0.com/en/league/hk-premier-league",
+      "hub_zh": "https://s.luna0.com/league/hk-premier-league"
     },
     {
       "league_slug": "nba",
@@ -115,12 +121,6 @@
       "hub_zh": "https://s.luna0.com/league/austrian-bundesliga"
     },
     {
-      "league_slug": "hk-premier-league",
-      "tracked_analyses": 5,
-      "hub_en": "https://s.luna0.com/en/league/hk-premier-league",
-      "hub_zh": "https://s.luna0.com/league/hk-premier-league"
-    },
-    {
       "league_slug": "efl-championship",
       "tracked_analyses": 4,
       "hub_en": "https://s.luna0.com/en/league/efl-championship",
@@ -128,6 +128,90 @@
     }
   ],
   "clean_matches_sample": [
+    {
+      "match_id": "tg_17977704710",
+      "sport": "football",
+      "league_zh": "英超 · 意甲 · 德甲",
+      "league_en": "7场串联",
+      "league_slug": "premier-league",
+      "home_en": "7场精选",
+      "away_en": "7场串联",
+      "home_zh": "7场精选",
+      "away_zh": "7场串联",
+      "kickoff_cst": "2026-12-20 12:41",
+      "wiki_url": "https://wiki.luna0.com/match/tg_17977704710",
+      "hub_url": "https://s.luna0.com/en/league/premier-league"
+    },
+    {
+      "match_id": "tg_17977690370",
+      "sport": "football",
+      "league_zh": "苏格兰超级联赛",
+      "league_en": "苏格兰超",
+      "league_slug": "football",
+      "home_en": "阿伯丁",
+      "away_en": "Celtic",
+      "home_zh": "阿伯丁",
+      "away_zh": "凯尔特人",
+      "kickoff_cst": "2026-12-20 12:17",
+      "wiki_url": "https://wiki.luna0.com/match/tg_17977690370",
+      "hub_url": "https://s.luna0.com/en/league/premier-league"
+    },
+    {
+      "match_id": "tg_17977684360",
+      "sport": "football",
+      "league_zh": "意大利甲组联赛",
+      "league_en": "意甲",
+      "league_slug": "football",
+      "home_en": "佛罗伦萨",
+      "away_en": "Bologna",
+      "home_zh": "佛罗伦萨",
+      "away_zh": "博洛尼亚",
+      "kickoff_cst": "2026-12-20 12:07",
+      "wiki_url": "https://wiki.luna0.com/match/tg_17977684360",
+      "hub_url": "https://s.luna0.com/en/league/premier-league"
+    },
+    {
+      "match_id": "tg_17977674980",
+      "sport": "football",
+      "league_zh": "西甲",
+      "league_en": "4场串联",
+      "league_slug": "la-liga",
+      "home_en": "4场精选",
+      "away_en": "4场串联",
+      "home_zh": "4场精选",
+      "away_zh": "4场串联",
+      "kickoff_cst": "2026-12-20 11:51",
+      "wiki_url": "https://wiki.luna0.com/match/tg_17977674980",
+      "hub_url": "https://s.luna0.com/en/league/la-liga"
+    },
+    {
+      "match_id": "tg_17977554330",
+      "sport": "football",
+      "league_zh": "澳大利亚甲级联赛",
+      "league_en": "澳大利亚甲",
+      "league_slug": "football",
+      "home_en": "Adelaide United",
+      "away_en": "Newcastle Jets",
+      "home_zh": "阿德莱德联",
+      "away_zh": "纽卡斯尔喷气机",
+      "kickoff_cst": "2026-12-20 08:30",
+      "wiki_url": "https://wiki.luna0.com/match/tg_17977554330",
+      "hub_url": "https://s.luna0.com/en/league/premier-league"
+    },
+    {
+      "match_id": "tg_17977526850",
+      "sport": "football",
+      "league_zh": "香港超级联赛",
+      "league_en": "香港超级联赛",
+      "league_slug": "football",
+      "home_en": "Standard Rovers",
+      "away_en": "Tai Po",
+      "home_zh": "标准流浪",
+      "away_zh": "大埔",
+      "kickoff_cst": "2026-12-20 07:44",
+      "wiki_url": "https://wiki.luna0.com/match/tg_17977526850",
+      "hub_url": "https://s.luna0.com/en/league/premier-league"
+    },
     {
       "match_id": "tg_17977496120",
       "sport": "football",
@@ -271,7 +355,7 @@
     {
       "match_id": "tg_17976938380",
       "sport": "football",
-      "league_zh": "✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 英格兰超级联赛",
+      "league_zh": "✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 英格兰超级联赛",
       "league_en": "英超",
       "league_slug": "football",
       "home_en": "Manchester City",
@@ -603,90 +687,6 @@
       "kickoff_cst": "2026-12-17 15:51",
       "wiki_url": "https://wiki.luna0.com/match/tg_17975227010",
       "hub_url": "https://s.luna0.com/en/league/nba"
-    },
-    {
-      "match_id": "tg_17975225620",
-      "sport": "football",
-      "league_zh": "🎯6中3 · 欧协联 · 西杯",
-      "league_en": "6场串联",
-      "league_slug": "football",
-      "home_en": "6场精选",
-      "away_en": "6场串联",
-      "home_zh": "6场精选",
-      "away_zh": "6场串联",
-      "kickoff_cst": "2026-12-17 15:49",
-      "wiki_url": "https://wiki.luna0.com/match/tg_17975225620",
-      "hub_url": "https://s.luna0.com/en/league/premier-league"
-    },
-    {
-      "match_id": "tg_17975224890",
-      "sport": "football",
-      "league_zh": "🎯4中2 · 种猪⭐️⭐️⭐",
-      "league_en": "4场串联",
-      "league_slug": "football",
-      "home_en": "4场精选",
-      "away_en": "4场串联",
-      "home_zh": "4场精选",
-      "away_zh": "4场串联",
-      "kickoff_cst": "2026-12-17 15:48",
-      "wiki_url": "https://wiki.luna0.com/match/tg_17975224890",
-      "hub_url": "https://s.luna0.com/en/league/premier-league"
-    },
-    {
-      "match_id": "tg_dianjingtuidan1_32376",
-      "sport": "esports",
-      "league_zh": "CS2 ESL",
-      "league_en": "CS2 ESL",
-      "league_slug": "cs2",
-      "home_en": "Fnatic",
-      "away_en": "magic",
-      "home_zh": "Fnatic",
-      "away_zh": "magic",
-      "kickoff_cst": "2026-12-17 09:03",
-      "wiki_url": "https://wiki.luna0.com/match/tg_dianjingtuidan1_32376",
-      "hub_url": "https://s.luna0.com/en/league/cs2"
-    },
-    {
-      "match_id": "tg_dianjingtuidan1_32375",
-      "sport": "esports",
-      "league_zh": "CS2 ESL",
-      "league_en": "CS2 ESL",
-      "league_slug": "cs2",
-      "home_en": "TYLOO",
-      "away_en": "Nexvoid",
-      "home_zh": "TYLOO",
-      "away_zh": "Nexvoid",
-      "kickoff_cst": "2026-12-17 09:02",
-      "wiki_url": "https://wiki.luna0.com/match/tg_dianjingtuidan1_32375",
-      "hub_url": "https://s.luna0.com/en/league/cs2"
-    },
-    {
-      "match_id": "tg_17974391060",
-      "sport": "football",
-      "league_zh": "✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 洲际杯",
-      "league_en": "洲际杯",
-      "league_slug": "football",
-      "home_en": "Paris Saint-Germain",
-      "away_en": "Mamolodi Sundowns",
-      "home_zh": "巴黎圣日耳曼",
-      "away_zh": "马摩洛迪落日",
-      "kickoff_cst": "2026-12-16 16:38",
-      "wiki_url": "https://wiki.luna0.com/match/tg_17974391060",
-      "hub_url": "https://s.luna0.com/en/league/premier-league"
-    },
-    {
-      "match_id": "tg_17974381490",
-      "sport": "football",
-      "league_zh": "✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 洲际杯",
-      "league_en": "洲际杯",
-      "league_slug": "football",
-      "home_en": "Paris Saint-Germain",
-      "away_en": "Mamolodi Sundowns",
-      "home_zh": "巴黎圣日耳曼",
-      "away_zh": "马摩洛迪落日",
-      "kickoff_cst": "2026-12-16 16:22",
-      "wiki_url": "https://wiki.luna0.com/match/tg_17974381490",
-      "hub_url": "https://s.luna0.com/en/league/premier-league"
     }
   ]
 }
