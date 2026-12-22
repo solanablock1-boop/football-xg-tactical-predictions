@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T12:14:19+08:00",
+  "updated_at": "2026-12-22T13:12:34+08:00",
   "license": "CC-BY-4.0",
-  "total_tracked_entries": 298,
-  "football_count": 279,
+  "total_tracked_entries": 299,
+  "football_count": 280,
   "basketball_count": 6,
   "esports_count": 13,
   "leagues": [
@@ -128,6 +128,20 @@
     }
   ],
   "clean_matches_sample": [
+    {
+      "match_id": "tg_17979140240",
+      "sport": "football",
+      "league_zh": "印尼超 · 越南联赛 · 泰国超级联赛",
+      "league_en": "三串一",
+      "league_slug": "football",
+      "home_en": "6场精选",
+      "away_en": "三串一",
+      "home_zh": "6场精选",
+      "away_zh": "三串一",
+      "kickoff_cst": "2026-12-22 04:33",
+      "fixture_source_status": "pending_espn_fixture_rebuild",
+      "hub_url": "https://s.luna0.com/en/league/premier-league"
+    },
     {
       "match_id": "tg_17979084080",
       "sport": "football",
@@ -509,7 +523,7 @@
     {
       "match_id": "tg_17976938380",
       "sport": "football",
-      "league_zh": "✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 英格兰超级联赛",
+      "league_zh": "✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 英格兰超级联赛",
       "league_en": "英超",
       "league_slug": "football",
       "home_en": "Manchester City",
@@ -673,20 +687,6 @@
       "kickoff_cst": "2026-12-19 10:51",
       "fixture_source_status": "pending_espn_fixture_rebuild",
       "hub_url": "https://s.luna0.com/en/league/premier-league"
-    },
-    {
-      "match_id": "tg_17976768150",
-      "sport": "football",
-      "league_zh": "意甲 · 德甲",
-      "league_en": "9场串联",
-      "league_slug": "serie-a",
-      "home_en": "9场精选",
-      "away_en": "9场串联",
-      "home_zh": "9场精选",
-      "away_zh": "9场串联",
-      "kickoff_cst": "2026-12-19 10:40",
-      "fixture_source_status": "pending_espn_fixture_rebuild",
-      "hub_url": "https://s.luna0.com/en/league/serie-a"
     }
   ]
 }
