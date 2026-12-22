@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-21T10:36:54+08:00",
+  "updated_at": "2026-12-22T12:14:19+08:00",
   "license": "CC-BY-4.0",
-  "total_tracked_entries": 295,
-  "football_count": 276,
+  "total_tracked_entries": 298,
+  "football_count": 279,
   "basketball_count": 6,
   "esports_count": 13,
   "leagues": [
     {
       "league_slug": "premier-league",
-      "tracked_analyses": 37,
+      "tracked_analyses": 40,
       "hub_en": "https://s.luna0.com/en/league/premier-league",
       "hub_zh": "https://s.luna0.com/league/premier-league"
     },
     {
       "league_slug": "la-liga",
-      "tracked_analyses": 31,
+      "tracked_analyses": 34,
       "hub_en": "https://s.luna0.com/en/league/la-liga",
       "hub_zh": "https://s.luna0.com/league/la-liga"
     },
@@ -50,7 +50,7 @@
     },
     {
       "league_slug": "saudi-pro-league",
-      "tracked_analyses": 12,
+      "tracked_analyses": 14,
       "hub_en": "https://s.luna0.com/en/league/saudi-pro-league",
       "hub_zh": "https://s.luna0.com/league/saudi-pro-league"
     },
@@ -85,16 +85,22 @@
       "hub_zh": "https://s.luna0.com/league/bundesliga-2"
     },
     {
+      "league_slug": "liga-portugal",
+      "tracked_analyses": 9,
+      "hub_en": "https://s.luna0.com/en/league/liga-portugal",
+      "hub_zh": "https://s.luna0.com/league/liga-portugal"
+    },
+    {
       "league_slug": "ligue-1",
       "tracked_analyses": 8,
       "hub_en": "https://s.luna0.com/en/league/ligue-1",
       "hub_zh": "https://s.luna0.com/league/ligue-1"
     },
     {
-      "league_slug": "liga-portugal",
+      "league_slug": "super-lig",
       "tracked_analyses": 7,
-      "hub_en": "https://s.luna0.com/en/league/liga-portugal",
-      "hub_zh": "https://s.luna0.com/league/liga-portugal"
+      "hub_en": "https://s.luna0.com/en/league/super-lig",
+      "hub_zh": "https://s.luna0.com/league/super-lig"
     },
     {
       "league_slug": "hk-premier-league",
@@ -119,15 +125,51 @@
       "tracked_analyses": 6,
       "hub_en": "https://s.luna0.com/en/league/austrian-bundesliga",
       "hub_zh": "https://s.luna0.com/league/austrian-bundesliga"
-    },
-    {
-      "league_slug": "super-lig",
-      "tracked_analyses": 5,
-      "hub_en": "https://s.luna0.com/en/league/super-lig",
-      "hub_zh": "https://s.luna0.com/league/super-lig"
     }
   ],
   "clean_matches_sample": [
+    {
+      "match_id": "tg_17979084080",
+      "sport": "football",
+      "league_zh": "沙特超 · 土耳其超 · 葡超",
+      "league_en": "三串一",
+      "league_slug": "football",
+      "home_en": "6场精选",
+      "away_en": "三串一",
+      "home_zh": "6场精选",
+      "away_zh": "三串一",
+      "kickoff_cst": "2026-12-22 03:00",
+      "fixture_source_status": "pending_espn_fixture_rebuild",
+      "hub_url": "https://s.luna0.com/en/league/premier-league"
+    },
+    {
+      "match_id": "tg_17978612750",
+      "sport": "football",
+      "league_zh": "沙特超 · 土耳其超 · 葡超",
+      "league_en": "三串一",
+      "league_slug": "football",
+      "home_en": "6场精选",
+      "away_en": "三串一",
+      "home_zh": "6场精选",
+      "away_zh": "三串一",
+      "kickoff_cst": "2026-12-21 13:54",
+      "fixture_source_status": "pending_espn_fixture_rebuild",
+      "hub_url": "https://s.luna0.com/en/league/premier-league"
+    },
+    {
+      "match_id": "tg_17978532470",
+      "sport": "football",
+      "league_zh": "✅红单 · 英超 · 西甲",
+      "league_en": "2场串联",
+      "league_slug": "premier-league",
+      "home_en": "2场精选",
+      "away_en": "2场串联",
+      "home_zh": "2场精选",
+      "away_zh": "2场串联",
+      "kickoff_cst": "2026-12-21 11:40",
+      "fixture_source_status": "pending_espn_fixture_rebuild",
+      "hub_url": "https://s.luna0.com/en/league/premier-league"
+    },
     {
       "match_id": "tg_17977825410",
       "sport": "football",
@@ -145,7 +187,7 @@
     {
       "match_id": "tg_17977824480",
       "sport": "football",
-      "league_zh": "英超 · 意甲 · 德甲",
+      "league_zh": "🎯3中2 · 英超 · 意甲 · 德甲",
       "league_en": "5场串联",
       "league_slug": "premier-league",
       "home_en": "5场精选",
@@ -159,7 +201,7 @@
     {
       "match_id": "tg_17977822590",
       "sport": "football",
-      "league_zh": "德甲 · 英超 · 意甲",
+      "league_zh": "🎯2中1 · 德甲 · 英超 · 意甲",
       "league_en": "四串一",
       "league_slug": "premier-league",
       "home_en": "4场精选",
@@ -173,7 +215,7 @@
     {
       "match_id": "tg_17977808030",
       "sport": "football",
-      "league_zh": "德国甲级联赛 · 西班牙甲 · 意大利甲",
+      "league_zh": "🎯4中2 · 德国甲级联赛 · 西班牙甲 · 意大利甲",
       "league_en": "三串一",
       "league_slug": "football",
       "home_en": "6场精选",
@@ -467,7 +509,7 @@
     {
       "match_id": "tg_17976938380",
       "sport": "football",
-      "league_zh": "✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 英格兰超级联赛",
+      "league_zh": "✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 英格兰超级联赛",
       "league_en": "英超",
       "league_slug": "football",
       "home_en": "Manchester City",
@@ -645,48 +687,6 @@
       "kickoff_cst": "2026-12-19 10:40",
       "fixture_source_status": "pending_espn_fixture_rebuild",
       "hub_url": "https://s.luna0.com/en/league/serie-a"
-    },
-    {
-      "match_id": "tg_17976745220",
-      "sport": "football",
-      "league_zh": "🎯9中6 · 英超 · 意甲 · 西甲",
-      "league_en": "10场串联",
-      "league_slug": "premier-league",
-      "home_en": "10场精选",
-      "away_en": "10场串联",
-      "home_zh": "10场精选",
-      "away_zh": "10场串联",
-      "kickoff_cst": "2026-12-19 10:02",
-      "fixture_source_status": "pending_espn_fixture_rebuild",
-      "hub_url": "https://s.luna0.com/en/league/premier-league"
-    },
-    {
-      "match_id": "tg_17976736640",
-      "sport": "football",
-      "league_zh": "中华台北木兰足",
-      "league_en": "2场串联",
-      "league_slug": "football",
-      "home_en": "2场精选",
-      "away_en": "2场串联",
-      "home_zh": "2场精选",
-      "away_zh": "2场串联",
-      "kickoff_cst": "2026-12-19 09:47",
-      "fixture_source_status": "pending_espn_fixture_rebuild",
-      "hub_url": "https://s.luna0.com/en/league/premier-league"
-    },
-    {
-      "match_id": "tg_17976725520",
-      "sport": "football",
-      "league_zh": "中华台北木兰足球联赛",
-      "league_en": "中华台北木兰足",
-      "league_slug": "football",
-      "home_en": "台中樱花 Women",
-      "away_en": "新北航源 Women",
-      "home_zh": "台中樱花女",
-      "away_zh": "新北航源女",
-      "kickoff_cst": "2026-12-19 09:29",
-      "fixture_source_status": "pending_espn_fixture_rebuild",
-      "hub_url": "https://s.luna0.com/en/league/premier-league"
     }
   ]
 }
