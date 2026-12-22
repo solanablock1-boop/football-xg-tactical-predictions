@@ -1,0 +1,7 @@
+site_name: LUNA0 Football xG & Sports Analytics Index
+site_description: Open white-hat tactical xG methodology, verified ESPN EPL standings efficiency, and NBA/Premier League/NFL fixture metadata.
+site_url: https://solanablock1-boop.github.io/football-xg-tactical-predictions/
+repo_url: https://github.com/solanablock1-boop/football-xg-tactical-predictions
+docs_dir: docs
+nav:
+  - Overview: index.md
