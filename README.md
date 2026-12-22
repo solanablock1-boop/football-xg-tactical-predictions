@@ -1,6 +1,6 @@
 # Football, NBA & CS2 Sports Data Reference Index (Open White-Hat Analytics)
 
-Structured **league coverage and fixture metadata index** covering **279 football, 6 NBA, and 13 CS2 esports** entries (100% pure sports statistics metadata; zero wagering or real-money content). Per-match preview pages are currently `pending_espn_fixture_rebuild` and link solely to canonical league hubs.
+Structured **league coverage and fixture metadata index** covering **280 football, 6 NBA, and 13 CS2 esports** entries (100% pure sports statistics metadata; zero wagering or real-money content). Per-match preview pages are currently `pending_espn_fixture_rebuild` and link solely to canonical league hubs.
 
 Maintained by **LUNA0 Sports Analytics** (updated `2026-12-22`).
 
@@ -33,6 +33,7 @@ Maintained by **LUNA0 Sports Analytics** (updated `2026-12-22`).
 
 | Match ID | Competition | Fixture | Kickoff (CST) | Canonical League Hub |
 | :--- | :--- | :--- | :---: | :--- |
+| `tg_17979140240` | 印尼超 · 越南联赛 · 泰国超级联赛 | 6场精选 vs 三串一 | 2026-12-22 04:33 | https://s.luna0.com/en/league/premier-league |
 | `tg_17979084080` | 沙特超 · 土耳其超 · 葡超 | 6场精选 vs 三串一 | 2026-12-22 03:00 | https://s.luna0.com/en/league/premier-league |
 | `tg_17978612750` | 沙特超 · 土耳其超 · 葡超 | 6场精选 vs 三串一 | 2026-12-21 13:54 | https://s.luna0.com/en/league/premier-league |
 | `tg_17978532470` | ✅红单 · 英超 · 西甲 | 2场精选 vs 2场串联 | 2026-12-21 11:40 | https://s.luna0.com/en/league/premier-league |
@@ -50,7 +51,6 @@ Maintained by **LUNA0 Sports Analytics** (updated `2026-12-22`).
 | `tg_17977674980` | 西甲 | 4场精选 vs 4场串联 | 2026-12-20 11:51 | https://s.luna0.com/en/league/la-liga |
 | `tg_17977554330` | 澳大利亚甲级联赛 | 阿德莱德联 vs 纽卡斯尔喷气机 | 2026-12-20 08:30 | https://s.luna0.com/en/league/premier-league |
 | `tg_17977526850` | 香港超级联赛 | 标准流浪 vs 大埔 | 2026-12-20 07:44 | https://s.luna0.com/en/league/premier-league |
-| `tg_17977496120` | 香港超级联赛 | 标准流浪 vs 大埔 | 12-20 15:00 | https://s.luna0.com/en/league/premier-league |
 
 ## 3. Multilingual LUNA0 Sports Hub URLs
 
