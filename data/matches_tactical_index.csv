@@ -1,7 +1,12 @@
 match_id,sport,league_zh,league_en,league_slug,home_en,away_en,home_zh,away_zh,kickoff_cst,fixture_source_status,hub_url
+tg_17979903130,football,土耳其杯 · 葡超 · 意大利超级杯,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-23 01:45,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17979556260,football,土耳其杯 · 葡超 · 意大利超级杯,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-22 16:07,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17979427610,football,印尼超级联赛,印尼超,football,Persijap Jepara,Pesiga Jakarta,杰帕拉,佩西加雅加达,2026-12-22 12:32,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17979425390,football,泰国甲级联赛,泰国甲级联赛,football,bangkok united,Chiang Rai United,曼谷联,清莱联,2026-12-22 12:28,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17979369670,football,葡超 · 种猪⭐️⭐️⭐,3场串联,football,3场精选,3场串联,3场精选,3场串联,2026-12-22 10:56,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17979140240,football,印尼超 · 越南联赛 · 泰国超级联赛,三串一,football,6场精选,三串一,6场精选,三串一,2026-12-22 04:33,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17979084080,football,沙特超 · 土耳其超 · 葡超,三串一,football,6场精选,三串一,6场精选,三串一,2026-12-22 03:00,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17978612750,football,沙特超 · 土耳其超 · 葡超,三串一,football,6场精选,三串一,6场精选,三串一,2026-12-21 13:54,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17978612750,football,🎯3中3 · 沙特超 · 土耳其超 · 葡超,三串一,football,6场精选,三串一,6场精选,三串一,2026-12-21 13:54,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17978532470,football,✅红单 · 英超 · 西甲,2场串联,premier-league,2场精选,2场串联,2场精选,2场串联,2026-12-21 11:40,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17977825410,football,荷兰甲组联赛,荷甲,football,Go Ahead Eagles,Ajax,前进之鹰,阿贾克斯,2026-12-20 16:02,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17977824480,football,🎯3中2 · 英超 · 意甲 · 德甲,5场串联,premier-league,5场精选,5场串联,5场精选,5场串联,2026-12-20 16:00,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
@@ -27,7 +32,7 @@ tg_17976983310,football,✅红单 · 英格兰超级联赛,英超,football,Manch
 tg_17976977790,football,西甲,西甲,la-liga,FC Barcelona,Real Sociedad,巴塞罗那,皇家苏斯达,2026-12-19 16:29,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/la-liga
 tg_17976974350,football,英格兰超级联赛,英超,football,Manchester City,Hull City,曼城,赫尔城,2026-12-19 16:23,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17976963730,football,🎯3中3 · 英超 · 西甲 · 意甲,4场串联,premier-league,4场精选,4场串联,4场精选,4场串联,2026-12-19 16:06,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17976938380,football,✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 英格兰超级联赛,英超,football,Manchester City,Hull City,曼城,赫尔城,2026-12-19 15:23,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17976938380,football,✅半红 · 英格兰超级联赛,英超,football,Manchester City,Hull City,曼城,赫尔城,2026-12-19 15:23,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17976909010,football,🎯4中2 · 英超,4场串联,premier-league,4场精选,4场串联,4场精选,4场串联,2026-12-19 14:35,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17976886890,football,英格兰冠军联赛,英冠,football,Millwall,查尔顿,米尔沃尔,查尔顿,2026-12-19 13:58,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17976869350,football,德国乙级联赛,德国乙级联赛,football,VfL Wolfsburg,bielefeld,沃尔夫斯堡,比勒费尔德,2026-12-19 13:28,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
@@ -55,8 +60,8 @@ tg_17975225620,football,🎯6中3 · 欧协联 · 西杯,6场串联,football,6�
 tg_17975224890,football,🎯4中2 · 种猪⭐️⭐️⭐,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-17 15:48,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_dianjingtuidan1_32376,esports,CS2 ESL,CS2 ESL,cs2,Fnatic,magic,Fnatic,magic,2026-12-17 09:03,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/cs2
 tg_dianjingtuidan1_32375,esports,CS2 ESL,CS2 ESL,cs2,TYLOO,Nexvoid,TYLOO,Nexvoid,2026-12-17 09:02,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/cs2
-tg_17974391060,football,✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 洲际杯,洲际杯,football,Paris Saint-Germain,Mamolodi Sundowns,巴黎圣日耳曼,马摩洛迪落日,2026-12-16 16:38,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17974381490,football,✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 洲际杯,洲际杯,football,Paris Saint-Germain,Mamolodi Sundowns,巴黎圣日耳曼,马摩洛迪落日,2026-12-16 16:22,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17974391060,football,✅半红 · 洲际杯,洲际杯,football,Paris Saint-Germain,Mamolodi Sundowns,巴黎圣日耳曼,马摩洛迪落日,2026-12-16 16:38,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17974381490,football,✅半红 · 洲际杯,洲际杯,football,Paris Saint-Germain,Mamolodi Sundowns,巴黎圣日耳曼,马摩洛迪落日,2026-12-16 16:22,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_dianjingtuidan1_32370,esports,CS2 ESL,CS2 ESL,cs2,Fnatic,Metizport,Fnatic,Metizpor,2026-12-16 13:30,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/cs2
 tg_17974277300,football,🎯6中3 · 西杯,6场串联,football,6场精选,6场串联,6场精选,6场串联,2026-12-16 13:28,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_dianjingtuidan1_32369,esports,CS2 ESL,CS2 ESL,cs2,Nemesis,magic,Nemesis,magic,2026-12-16 13:28,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/cs2
@@ -66,7 +71,7 @@ tg_17972441450,football,意甲 · 英超 · 西甲,4场串联,premier-league,4�
 tg_17972395690,football,意甲 · 英超 · 西甲,4场串联,premier-league,4场精选,4场串联,4场精选,4场串联,2026-12-14 09:12,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17971741750,football,✅红单 · 荷兰甲组联赛,荷甲,football,FC Groningen,Feyenoord,格罗宁根,费耶诺德,2026-12-13 15:02,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17971727650,football,✅红单 · 荷兰甲组联赛,荷甲,football,FC Groningen,Feyenoord,格罗宁根,费耶诺德,2026-12-13 14:39,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971703530,football,✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · ✅半红 · 奥地利甲组联赛,奥甲,football,RB Salzburg,Wolfsberger AC,萨尔茨堡红牛,沃尔夫斯贝格,2026-12-13 13:59,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17971703530,football,✅半红 · 奥地利甲组联赛,奥甲,football,RB Salzburg,Wolfsberger AC,萨尔茨堡红牛,沃尔夫斯贝格,2026-12-13 13:59,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17971697290,football,奥地利甲组联赛,奥甲,football,RB Salzburg,Wolfsberger AC,萨尔茨堡红牛,沃尔夫斯贝格,2026-12-13 13:48,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17971673710,football,意大利甲组联赛,意甲,football,Lazio,AS Roma,拉齐奥,罗马,2026-12-13 13:09,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17971632590,football,中华台北甲级联赛,中华台北甲,football,Tainan City TSG,Tatung FC,台南市钢铁,大同,2026-12-13 12:00,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
@@ -74,8 +79,3 @@ tg_17971617270,football,✅红单 · 荷兰甲组联赛,荷甲,football,PSV,SC T
 tg_17971613600,football,香港超级联赛,香港超级联赛,football,Eastern SC,Kitchee,东方体育会,杰志,2026-12-13 11:29,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17971610300,football,荷兰甲组联赛,荷甲,football,PSV,SC Telstar,PSV,特尔斯达,2026-12-13 11:23,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17971602640,football,肯尼亚超级联赛,肯尼亚超,football,Shabana FC,Bandari FC,沙巴纳,班得瑞,2026-12-13 11:11,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971573970,football,香港超级联赛,香港超级联赛,football,Eastern SC,Kitchee,东方体育会,杰志,2026-12-13 10:23,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971541030,football,缅甸全国联赛,缅甸全国联赛,football,Yangon City,Dagon Star United,仰光城,达贡星联,2026-12-13 09:28,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971533780,football,香港甲组联赛,香港甲组联赛,football,Yuen Long,Hoi King,元朗,凯景,2026-12-13 09:16,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971528140,football,香港甲组联赛,香港甲组联赛,football,Resources Capital,Tung Sing,晋峰,东升,2026-12-13 09:06,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971522300,football,香港甲组联赛,香港甲组联赛,football,Yuen Long,Hoi King,元朗,凯景,2026-12-13 08:57,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
