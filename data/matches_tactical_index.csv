@@ -1,9 +1,30 @@
 match_id,sport,league_zh,league_en,league_slug,home_en,away_en,home_zh,away_zh,kickoff_cst,fixture_source_status,hub_url
+tg_17980505210,football,希腊杯,希腊杯,football,塞萨洛尼基,拉里萨,塞萨洛尼基,拉里萨,2026-12-23 18:28,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980503520,football,希腊超级联赛甲级,希腊超甲级,football,奥林匹亚科斯,AEK雅典,奥林匹亚科斯,AEK雅典,2026-12-23 18:25,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980496760,football,土耳其杯资格赛,土耳其杯资格赛,football,Galatasaray,亩体育俱乐部,加拉塔萨雷,亩体育俱乐部,2026-12-23 18:14,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980492190,football,土耳其杯资格赛,土耳其杯资格赛,football,Galatasaray,亩体育俱乐部,加拉塔萨雷,亩体育俱乐部,2026-12-23 18:06,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980486890,football,土耳其杯资格赛,土耳其杯资格赛,football,Galatasaray,亩体育俱乐部,加拉塔萨雷,亩体育俱乐部,2026-12-23 17:58,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980417790,football,阿联酋超级联赛,阿联酋超,football,阿积曼,迪拜祈祷,阿积曼,迪拜祈祷,2026-12-23 16:02,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980411740,football,希腊杯,希腊杯,football,OFI克里特,特里波利斯,OFI克里特,特里波利斯,2026-12-23 15:52,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980403770,football,土耳其杯资格赛,土耳其杯资格赛,football,法蒂赫卡拉古鲁克,Caykur Rizespor,法蒂赫卡拉古鲁克,里泽体育,2026-12-23 15:39,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980394340,football,阿联酋超 · 土耳其杯 · 沙特超级杯,6场串联,football,6场精选,6场串联,6场精选,6场串联,2026-12-23 15:23,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980337710,football,阿联酋超 · 沙特超级杯 · 希腊超甲组,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-23 13:49,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980293510,football,马来西亚超级联赛,马来西亚超,football,Johor Darul Ta'zim,雪兰莪,柔佛达罗塔晋,雪兰莪,2026-12-23 12:35,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980287250,football,马来西亚超级联赛,马来西亚超,football,Johor Darul Ta'zim,雪兰莪,柔佛达罗塔晋,雪兰莪,2026-12-23 12:25,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_dianjingtuidan1_32404,esports,DOTA2 EPL 大师赛,DOTA2 E,cs2,ICxI,MODUS,ICxI,MODUS,2026-12-23 11:55,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/cs2
+tg_17980260990,football,日本天皇杯,日本天皇杯,football,横滨,Yokohama F. Marinos,横滨,横滨水手,2026-12-23 11:41,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980255520,football,泰国甲组联赛,泰国甲组联赛,football,拉西塞莱联,巴蜀,拉西塞莱联,巴蜀,2026-12-23 11:32,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980233480,football,日本天皇杯,日本天皇杯,football,广岛三箭,Gamba Osaka,广岛三箭,大阪飞脚,2026-12-23 10:55,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980217530,football,土耳其格利西姆联赛U19,土耳其格利西姆,football,阿勒泰 U19,索克1970 U19,阿勒泰U19,索克1970 U,2026-12-23 10:29,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980190030,football,日本天皇杯,日本天皇杯,football,广岛三箭,Gamba Osaka,广岛三箭,大阪飞脚,2026-12-23 09:43,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980153110,football,4场串联,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-23 08:41,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980152690,football,4场串联,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-23 08:41,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17980067470,football,日本天皇杯 · 泰国超级联赛,6场串联,football,6场精选,6场串联,6场精选,6场串联,2026-12-23 06:19,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17979903130,football,土耳其杯 · 葡超 · 意大利超级杯,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-23 01:45,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17979556260,football,土耳其杯 · 葡超 · 意大利超级杯,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-22 16:07,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17979556260,football,🎯2中1 · 土耳其杯 · 葡超 · 意大利超级杯,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-22 16:07,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17979427610,football,印尼超级联赛,印尼超,football,Persijap Jepara,Pesiga Jakarta,杰帕拉,佩西加雅加达,2026-12-22 12:32,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17979425390,football,泰国甲级联赛,泰国甲级联赛,football,bangkok united,Chiang Rai United,曼谷联,清莱联,2026-12-22 12:28,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17979369670,football,葡超 · 种猪⭐️⭐️⭐,3场串联,football,3场精选,3场串联,3场精选,3场串联,2026-12-22 10:56,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
+tg_17979369670,football,🎯2中1 · 葡超 · 种猪⭐️⭐️⭐,3场串联,football,3场精选,3场串联,3场精选,3场串联,2026-12-22 10:56,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17979140240,football,印尼超 · 越南联赛 · 泰国超级联赛,三串一,football,6场精选,三串一,6场精选,三串一,2026-12-22 04:33,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17979084080,football,沙特超 · 土耳其超 · 葡超,三串一,football,6场精选,三串一,6场精选,三串一,2026-12-22 03:00,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17978612750,football,🎯3中3 · 沙特超 · 土耳其超 · 葡超,三串一,football,6场精选,三串一,6场精选,三串一,2026-12-21 13:54,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
@@ -58,24 +79,3 @@ tg_17975901790,football,🎯5中2 · 澳超 · 意甲 · 德甲,8场串联,serie
 tg_17975227010,basketball,🎯3中2 · NBA,3场串联,nba,3场精选,3场串联,3场精选,3场串联,2026-12-17 15:51,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/nba
 tg_17975225620,football,🎯6中3 · 欧协联 · 西杯,6场串联,football,6场精选,6场串联,6场精选,6场串联,2026-12-17 15:49,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
 tg_17975224890,football,🎯4中2 · 种猪⭐️⭐️⭐,4场串联,football,4场精选,4场串联,4场精选,4场串联,2026-12-17 15:48,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_dianjingtuidan1_32376,esports,CS2 ESL,CS2 ESL,cs2,Fnatic,magic,Fnatic,magic,2026-12-17 09:03,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/cs2
-tg_dianjingtuidan1_32375,esports,CS2 ESL,CS2 ESL,cs2,TYLOO,Nexvoid,TYLOO,Nexvoid,2026-12-17 09:02,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/cs2
-tg_17974391060,football,✅半红 · 洲际杯,洲际杯,football,Paris Saint-Germain,Mamolodi Sundowns,巴黎圣日耳曼,马摩洛迪落日,2026-12-16 16:38,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17974381490,football,✅半红 · 洲际杯,洲际杯,football,Paris Saint-Germain,Mamolodi Sundowns,巴黎圣日耳曼,马摩洛迪落日,2026-12-16 16:22,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_dianjingtuidan1_32370,esports,CS2 ESL,CS2 ESL,cs2,Fnatic,Metizport,Fnatic,Metizpor,2026-12-16 13:30,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/cs2
-tg_17974277300,football,🎯6中3 · 西杯,6场串联,football,6场精选,6场串联,6场精选,6场串联,2026-12-16 13:28,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_dianjingtuidan1_32369,esports,CS2 ESL,CS2 ESL,cs2,Nemesis,magic,Nemesis,magic,2026-12-16 13:28,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/cs2
-tg_17974264390,football,🎯5中3 · 种猪⭐️⭐️⭐,5场串联,football,5场精选,5场串联,5场精选,5场串联,2026-12-16 13:07,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17972631090,football,阿塞拜疆超级联赛,阿塞拜疆超,football,Neftchi Baku,Imisli FK,巴库尼菲治,伊米斯利,2026-12-14 15:45,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17972441450,football,意甲 · 英超 · 西甲,4场串联,premier-league,4场精选,4场串联,4场精选,4场串联,2026-12-14 10:29,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17972395690,football,意甲 · 英超 · 西甲,4场串联,premier-league,4场精选,4场串联,4场精选,4场串联,2026-12-14 09:12,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971741750,football,✅红单 · 荷兰甲组联赛,荷甲,football,FC Groningen,Feyenoord,格罗宁根,费耶诺德,2026-12-13 15:02,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971727650,football,✅红单 · 荷兰甲组联赛,荷甲,football,FC Groningen,Feyenoord,格罗宁根,费耶诺德,2026-12-13 14:39,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971703530,football,✅半红 · 奥地利甲组联赛,奥甲,football,RB Salzburg,Wolfsberger AC,萨尔茨堡红牛,沃尔夫斯贝格,2026-12-13 13:59,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971697290,football,奥地利甲组联赛,奥甲,football,RB Salzburg,Wolfsberger AC,萨尔茨堡红牛,沃尔夫斯贝格,2026-12-13 13:48,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971673710,football,意大利甲组联赛,意甲,football,Lazio,AS Roma,拉齐奥,罗马,2026-12-13 13:09,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971632590,football,中华台北甲级联赛,中华台北甲,football,Tainan City TSG,Tatung FC,台南市钢铁,大同,2026-12-13 12:00,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971617270,football,✅红单 · 荷兰甲组联赛,荷甲,football,PSV,SC Telstar,PSV,特尔斯达,2026-12-13 11:35,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971613600,football,香港超级联赛,香港超级联赛,football,Eastern SC,Kitchee,东方体育会,杰志,2026-12-13 11:29,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971610300,football,荷兰甲组联赛,荷甲,football,PSV,SC Telstar,PSV,特尔斯达,2026-12-13 11:23,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
-tg_17971602640,football,肯尼亚超级联赛,肯尼亚超,football,Shabana FC,Bandari FC,沙巴纳,班得瑞,2026-12-13 11:11,pending_espn_fixture_rebuild,https://s.luna0.com/en/league/premier-league
